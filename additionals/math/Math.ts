@@ -57,7 +57,7 @@ export const MathConstants = Object.freeze({
   G       : 6.67384e-11,       // Gravitational (m³/kg·s²)
   g       : 9.80665,           // Standard gravity (m/s²)
   c       : 299792458,         // Speed of light (m/s)
-  F       : 6.02214129e23 * Math.E,  // Faraday (C/mol)
+  F       : 96485.3365,        // Faraday (C/mol)
   R       : 8.314462175,       // Gas constant (J/mol·K)
   Mu      : 1.2566370614e-6,   // Vacuum permeability (H/m)
   Z       : 376.73031,         // Impedance free space (Ω)
